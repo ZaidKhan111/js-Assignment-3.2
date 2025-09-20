@@ -1,0 +1,35 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.d1 {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.cont {
+    width: 30%;
+    height: 100%;
+    background-color: rgb(174, 179, 184);
+}
+
+.upper-cont,
+.lower-cont {
+    width: 100%;
+    height: 50%;
+}
+
+.upper-cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.lower-cont {
+    background-color: orange;
+}
